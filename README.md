@@ -153,6 +153,7 @@ npx skills list
 | [Superpowers - Parallel Agents](https://github.com/obra/superpowers) | obra | 强推 | 多个子 Agent 并行执行独立任务 | `npx skills add obra/superpowers@dispatching-parallel-agents` |
 | [Superpowers - Plan Mode](https://github.com/obra/superpowers) | obra | 强推 | 先规划再执行，防止 AI 乱改代码 | `npx skills add obra/superpowers@writing-plans` |
 | [Superpowers - Git Worktrees](https://github.com/obra/superpowers) | obra | 好用 | 隔离工作区，不影响主分支 | `npx skills add obra/superpowers@using-git-worktrees` |
+| [Maos-Redbook](https://github.com/Justinjchen-Cornell/Maos-Redbook) | Justin Chen | 强推 | 毛选战略思维库：矛盾论/实践论/军事战略/群众路线/统一战线 5 框架，资源劣势下的决策方法论 | `npx skills add Justinjchen-Cornell/Maos-Redbook` |
 
 ---
 
